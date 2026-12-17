@@ -1,3 +1,5 @@
+Name : yousef mostafa el-sayed ahmed shahin
+Id : 512395940
 # Online Store Sales 2025 - Data Visualization
 
 Sample sales dataset (synthetic) and an interactive dashboard.
